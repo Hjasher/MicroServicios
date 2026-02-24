@@ -1,0 +1,4 @@
+Manteca,25
+Aceite,30
+Arroz,13
+Pollo,35
